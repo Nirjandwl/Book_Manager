@@ -1,0 +1,5 @@
+/* Nav Css */
+@import "tailwindcss";
+.navHead {
+    font-size: 30px;
+}
